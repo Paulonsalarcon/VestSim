@@ -4,4 +4,4 @@ flask
 Flask-Bcrypt==0.7.1
 SQLAlchemy
 pyyaml
-PyJWT==1.4.2
+PyJWT==2.12.0
